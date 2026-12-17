@@ -145,5 +145,4 @@
     <string name="game_load_priority_summary">Definir prioridade de recursos durante o lançamento do jogo</string>
     <string name="game_cache_management_title">Gestão de Cache</string>
     <string name="game_cache_management_summary">Otimizar a cache do jogo para tempos de carregamento mais rápidos</string>
-    <string name="game_memory_boosted">Memory boosted</string>
 </resources>

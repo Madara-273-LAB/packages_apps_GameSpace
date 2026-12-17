@@ -145,5 +145,4 @@
     <string name="game_load_priority_summary">Đặt mức độ ưu tiên tài nguyên khi khởi chạy game</string>
     <string name="game_cache_management_title">Quản lý bộ nhớ đệm</string>
     <string name="game_cache_management_summary">Tối ưu bộ nhớ đệm game để rút ngắn thời gian tải</string>
-    <string name="game_memory_boosted">Memory boosted</string>
 </resources>

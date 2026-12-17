@@ -145,5 +145,4 @@
     <string name="game_load_priority_summary">Ustaw priorytet zasobów podczas uruchamiania gry</string>
     <string name="game_cache_management_title">Zarządzanie pamięcią podręczną</string>
     <string name="game_cache_management_summary">Optymalizuj pamięć podręczną gry dla szybszego ładowania</string>
-    <string name="game_memory_boosted">Memory boosted</string>
 </resources>
