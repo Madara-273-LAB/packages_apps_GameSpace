@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="low_resolution_title">Нижча роздільна здатність</string>
+    <string name="low_resolution_summary">Запускати гру на 70% роздільної здатності. Може бути плавніше, але менш чітко. Після зміни гра закриється</string>
+    <string name="low_resolution_restart">Роздільну здатність змінено. Відкрийте гру знову</string>
+    <string name="vulkan_drivers_title">Драйвери Vulkan</string>
+    <string name="vulkan_drivers_summary">Імпорт драйверів Turnip для ігор</string>
+    <string name="vulkan_drivers_warning">Імпортуйте драйвер Turnip як файл ZIP або SO, а потім виберіть його в параметрах гри. Драйвер працює всередині гри, тому імпортуйте лише файли, яким довіряєте.</string>
+    <string name="vulkan_drivers_imported">Імпортовані драйвери</string>
+    <string name="vulkan_driver_title">Драйвер Vulkan</string>
+    <string name="vulkan_driver_system">Системний</string>
+    <string name="vulkan_driver_import">Імпортувати драйвер</string>
+    <string name="vulkan_driver_importing">Імпорт…</string>
+    <string name="vulkan_driver_imported">Драйвер імпортовано</string>
+    <string name="vulkan_driver_invalid">Цей файл не є сумісним драйвером Vulkan</string>
+    <string name="vulkan_driver_import_failed">Не вдалося імпортувати драйвер</string>
+    <string name="vulkan_driver_remove_failed">Не вдалося вилучити драйвер</string>
+    <string name="vulkan_driver_remove_title">Вилучити драйвер</string>
+    <string name="vulkan_driver_remove_message">Вилучити %1$s? Ігри з ним повернуться до системного драйвера.</string>
+    <string name="vulkan_driver_restart">Драйвер змінено. Відкрийте гру знову</string>
+</resources>
